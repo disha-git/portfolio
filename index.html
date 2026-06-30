@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disha Dasgupta | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Disha</div>
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+            </ul>
+        </nav>
+        <a href="#contact" class="btn-contact">Contact Me</a>
+    </header>
+
+    <main>
+        
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <span class="greeting">Hi</span>
+                <h1>I'm <span class="highlight">Disha Dasgupta</span></h1>
+                <p class="bio">
+                    I am an Artificial Intelligence and Data Science student who is also interested in web development. 
+                    I like learning new ideas, making basic web pages, and working on my coding skills each day.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">Hire Me</a>
+                    <a href="#experience" class="btn-secondary">Experience</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <img src="IMG_9264.avif" alt="Disha Dasgupta Portrait" class="hero-profile-img">
+            </div>
+        </section>
+
+        <section id="services" class="section-container">
+            <h2 class="section-title">Services</h2>
+            <div class="grid-layout">
+                <article class="card">
+                    <h3>Web Development</h3>
+                    <p class="card-desc">Building responsive, structured, and modern web pages using frontend and backend technologies.</p>
+                </article>
+                <article class="card">
+                    <h3>Machine Learning Solutions</h3>
+                    <p class="card-desc">Developing predictive architectures, implementing data models, and designing smart workflows.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="experience" class="section-container">
+            <h2 class="section-title">Experience</h2>
+            <p class="section-subtitle"><em>Learning through hands-on experience.</em></p>
+            
+            <div class="experience-list">
+                <article class="card">
+                    <header>
+                        <h3>Full-Stack Web Development Intern</h3>
+                        <p class="sub-text">D&D Learning Private Limited</p>
+                    </header>
+                </article>
+
+                <article class="card">
+                    <header>
+                        <h3>Machine Learning Intern</h3>
+                        <p class="sub-text">NIT Agartala – HCI and AI Lab</p>
+                    </header>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects" class="section-container">
+            <h2 class="section-title">Projects</h2>
+            <div class="grid-layout">
+                
+                <article class="card">
+                    <header>
+                        <h3>Medical Chatbot (RAG System)</h3>
+                    </header>
+                    <p class="card-desc">Provides accurate, context-aware answers using specialized medical data to prevent AI hallucinations.</p>
+                    <footer>
+                        <ul class="tech-tags">
+                            <li><span class="tech-badge">LangChain</span></li>
+                            <li><span class="tech-badge">Pinecone</span></li>
+                            <li><span class="tech-badge">Hugging Face</span></li>
+                            <li><span class="tech-badge">Flask</span></li>
+                        </ul>
+                    </footer>
+                </article>
+
+                <article class="card">
+                    <header>
+                        <h3>Intelligent Invoice Processing</h3>
+                    </header>
+                    <p class="card-desc">Uses machine learning to automatically parse, classify, and extract key data points from financial invoices, storing the structured results directly into a database.</p>
+                    <footer>
+                        <ul class="tech-tags">
+                            <li><span class="tech-badge">Python</span></li>
+                            <li><span class="tech-badge">Scikit-Learn</span></li>
+                            <li><span class="tech-badge">SQL</span></li>
+                        </ul>
+                    </footer>
+                </article>
+                
+            </div>
+        </section>
+
+        <section id="education" class="section-container">
+            <h2 class="section-title">Education</h2>
+            <article class="card single-card">
+                <header>
+                    <h3>B.Tech in Computer Science and Engineering (Artificial Intelligence & Data Science)</h3>
+                    <p class="sub-text">Techno College of Engineering, Agartala</p>
+                </header>
+                <p class="status"><strong>Status:</strong> 4th Year Student</p>
+            </article>
+        </section>
+
+        <section id="contact" class="section-container form-container">
+            <h2 class="section-title">Contact Me</h2>
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                     <button type="submit" class="btn-submit">Send Message</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="social-links">
+            <a href="https://github.com/disha-git" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/disha-dasgupta/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+        <p class="copyright">&copy; 2026 Disha Dasgupta. Built from scratch.</p>
+    </footer>
+
+</body>
+</html>
